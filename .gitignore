@@ -1,0 +1,11 @@
+# Ignore editor files and OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+node_modules/
+.env
+
+# Ignore build artifacts
+dist/
+build/

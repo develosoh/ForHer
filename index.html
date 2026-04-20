@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spring Memory</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!--  Dedicated background layer -->
+<div class="bg"></div>
+
+<!-- Rain canvas -->
+<canvas id="rainCanvas"></canvas>
+
+<!-- Intro Dialog -->
+<div id="dialog">
+  <div class="dialog-box">
+    <h1 class="fade-in">Hey you!</h1>
+    <button onclick="startSite()">Let's play together</button>
+  </div>
+</div>
+
+<!-- Main -->
+<div id="main" class="hidden">
+  <div class="overlay"></div>
+
+  <h2 id="quote" class="quote"></h2>
+  
+ 
+  <audio id="bgMusic" loop>
+    <source src="css/New Project (2).mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="fireflies"></div>
+</div>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
